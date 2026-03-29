@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chetna Gurnule | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* Sidebar */
+
+.sidebar{
+position:fixed;
+left:0;
+top:0;
+bottom:0;
+width:260px;
+background:linear-gradient(180deg,#0ea5a4,#087b79);
+padding:30px;
+color:white;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.sidebar h2{
+font-size:22px;
+}
+
+.nav-btn{
+text-decoration:none;
+color:white;
+padding:12px;
+border-radius:8px;
+background:rgba(255,255,255,0.15);
+font-weight:500;
+}
+
+.nav-btn:hover{
+background:rgba(0,0,0,0.3);
+}
+
+/* Main */
+
+.main{
+margin-left:280px;
+padding:60px;
+}
+
+.hero{
+display:flex;
+align-items:center;
+gap:60px;
+}
+
+.hero img{
+width:300px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+font-size:40px;
+}
+
+h2{
+color:#0ea5a4;
+margin-top:60px;
+margin-bottom:20px;
+}
+
+p{
+line-height:1.7;
+font-size:17px;
+}
+
+.typing span{
+color:#0ea5a4;
+border-right:3px solid #0ea5a4;
+padding-right:5px;
+}
+
+/* Skills */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:20px;
+}
+
+.skill{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.skill img{
+width:50px;
+margin-bottom:10px;
+}
+
+/* Contact */
+
+.contact{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:500px;
+}
+
+.contact a{
+display:block;
+margin:10px 0;
+text-decoration:none;
+color:#0ea5a4;
+font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Chetna Gurnule</h2>
+
+<a href="#about" class="nav-btn">About</a>
+<a href="#skills" class="nav-btn">Skills</a>
+<a href="#contact" class="nav-btn">Contact</a>
+
+</div>
+
+<div class="main">
+
+<section id="about" class="hero">
+
+<img src="chetna.jpg" alt="Chetna Gurnule">
+
+<div>
+
+<h1 class="typing">Hello I'm <span id="typeText"></span></h1>
+
+<p>
+I am <b>Chetna Gurnule</b>, an engineering student passionate about technology,
+learning new programming skills, and building creative projects.
+I enjoy exploring web development and improving my technical knowledge.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<p>HTML</p>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+<p>CSS</p>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<p>JavaScript</p>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+<p>Python</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>You can reach me here:</p>
+
+<a href="mailto:chetnagurnule10@gmail.com">
+Email: chetnagurnule10@gmail.com
+</a>
+
+<a href="https://www.linkedin.com/in/chetna-gurnule-6374223a2" target="_blank">
+LinkedIn Profile
+</a>
+
+</div>
+
+</section>
+
+</div>
+
+
+<script>
+
+const text="Chetna Gurnule";
+
+let i=0;
+let forward=true;
+
+const el=document.getElementById("typeText");
+
+function typeLoop(){
+
+if(forward){
+
+if(i<text.length){
+
+el.textContent+=text.charAt(i);
+i++;
+
+}
+
+else{
+
+forward=false;
+
+}
+
+}
+
+else{
+
+if(i>0){
+
+el.textContent=el.textContent.slice(0,-1);
+i--;
+
+}
+
+else{
+
+forward=true;
+
+}
+
+}
+
+setTimeout(typeLoop,120);
+
+}
+
+typeLoop();
+
+</script>
+
+</body>
+</html>
